@@ -6,7 +6,7 @@
 
 ![Resumen de Twitch Game Pulse](docs/img/graficos.png)
 
-## En resumen
+## Resumen
 
 - **Problema:** sin herramientas de pago es difícil saber qué juegos están creciendo en Twitch, una señal clave para marketing y patrocinios.
 - **Datos:** snapshots diarios del top 100 de juegos de la API Helix de Twitch, recogidos por un workflow de GitHub Actions.
